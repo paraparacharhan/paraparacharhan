@@ -19,6 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-Q: How do you keep a moron in suspense?
+Hug me now, you mad, impetuous fool!! Oh wait... I&#x27;m a computer, and you&#x27;re a person. It would never work out. Never mind.
 
 <!-- fortune:end -->
