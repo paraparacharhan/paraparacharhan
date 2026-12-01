@@ -19,6 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-The longer the title, the less important the job.
+Space is big. You just won&#x27;t believe how vastly, hugely, mind-bogglingly big it is. I mean, you may think it&#x27;s a long way down the road to the drug store, but that&#x27;s just peanuts to space.
+
+<p align="right">-- The Hitchhiker&#x27;s Guide to the Galaxy</p>
 
 <!-- fortune:end -->
