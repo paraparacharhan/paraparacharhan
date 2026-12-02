@@ -19,8 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-Space is big. You just won&#x27;t believe how vastly, hugely, mind-bogglingly big it is. I mean, you may think it&#x27;s a long way down the road to the drug store, but that&#x27;s just peanuts to space.
-
-<p align="right">-- The Hitchhiker&#x27;s Guide to the Galaxy</p>
+If it has syntax, it isn&#x27;t user friendly.
 
 <!-- fortune:end -->
