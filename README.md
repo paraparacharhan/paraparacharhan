@@ -19,6 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-If it has syntax, it isn&#x27;t user friendly.
+If you want to travel around the world and be invited to speak at a lot of different places, just write a Unix operating system.
+
+<p align="right">-- Linus Torvalds</p>
 
 <!-- fortune:end -->
