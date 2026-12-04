@@ -19,8 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-If you want to travel around the world and be invited to speak at a lot of different places, just write a Unix operating system.
-
-<p align="right">-- Linus Torvalds</p>
+An idea is not responsible for the people who believe in it.
 
 <!-- fortune:end -->
