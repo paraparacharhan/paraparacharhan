@@ -19,6 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-An idea is not responsible for the people who believe in it.
+The cost of living is going up, and the chance of living is going down.
 
 <!-- fortune:end -->
