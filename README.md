@@ -19,6 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-The cost of living is going up, and the chance of living is going down.
+Remember, even if you win the rat race -- you&#x27;re still a rat.
 
 <!-- fortune:end -->
