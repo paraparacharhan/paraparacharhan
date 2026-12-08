@@ -19,6 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-Remember, even if you win the rat race -- you&#x27;re still a rat.
+They don&#x27;t know how the world is shaped. And so they give it a shape, and try to make everything fit it. They separate the right from the left, the man from the woman, the plant from the animal, the sun from the moon. They only want to count to two.
+
+<p align="right">-- Emma Bull, &quot;Bone Dance&quot;</p>
 
 <!-- fortune:end -->
