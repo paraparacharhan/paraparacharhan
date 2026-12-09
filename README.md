@@ -19,8 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-They don&#x27;t know how the world is shaped. And so they give it a shape, and try to make everything fit it. They separate the right from the left, the man from the woman, the plant from the animal, the sun from the moon. They only want to count to two.
-
-<p align="right">-- Emma Bull, &quot;Bone Dance&quot;</p>
+Q: How many IBM 370&#x27;s does it take to execute a job? A: Four, three to hold it down, and one to rip its head off.
 
 <!-- fortune:end -->
