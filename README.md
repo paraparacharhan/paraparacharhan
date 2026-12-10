@@ -19,6 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-Q: How many IBM 370&#x27;s does it take to execute a job? A: Four, three to hold it down, and one to rip its head off.
+Computers make excellent and efficient servants, but I have no wish to serve under them. Captain, a starship also runs on loyalty to one man. And nothing can replace it or him.
+
+<p align="right">-- Spock, &quot;The Ultimate Computer&quot;, stardate 4729.4</p>
 
 <!-- fortune:end -->
