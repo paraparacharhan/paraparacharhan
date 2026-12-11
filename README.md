@@ -19,8 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-Computers make excellent and efficient servants, but I have no wish to serve under them. Captain, a starship also runs on loyalty to one man. And nothing can replace it or him.
+Advertising is a valuable economic factor because it is the cheapest way of selling goods, particularly if the goods are worthless.
 
-<p align="right">-- Spock, &quot;The Ultimate Computer&quot;, stardate 4729.4</p>
+<p align="right">-- Sinclair Lewis</p>
 
 <!-- fortune:end -->
