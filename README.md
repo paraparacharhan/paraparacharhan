@@ -19,8 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-Advertising is a valuable economic factor because it is the cheapest way of selling goods, particularly if the goods are worthless.
-
-<p align="right">-- Sinclair Lewis</p>
+Those who can, do; those who can&#x27;t, write. Those who can&#x27;t write work for the Bell Labs Record.
 
 <!-- fortune:end -->
