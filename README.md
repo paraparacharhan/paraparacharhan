@@ -19,6 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-Those who can, do; those who can&#x27;t, write. Those who can&#x27;t write work for the Bell Labs Record.
+The universe is an island, surrounded by whatever it is that surrounds universes.
 
 <!-- fortune:end -->
