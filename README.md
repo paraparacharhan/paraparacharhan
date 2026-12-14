@@ -19,6 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-The universe is an island, surrounded by whatever it is that surrounds universes.
+I don&#x27;t want to achieve immortality through my work. I want to achieve immortality through not dying.
+
+<p align="right">-- Woody Allen</p>
 
 <!-- fortune:end -->
