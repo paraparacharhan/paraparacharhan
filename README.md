@@ -19,8 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-I don&#x27;t want to achieve immortality through my work. I want to achieve immortality through not dying.
-
-<p align="right">-- Woody Allen</p>
+&lt;Flimsy&gt; Anyone here knowledgable in matters of water fowl? If you walk through a park, and a goose starts following you... and ends up following you more than half a mile until you reach your car... at 11pm. Is the goose rabid or something?
 
 <!-- fortune:end -->
