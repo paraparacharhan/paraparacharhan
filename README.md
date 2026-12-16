@@ -19,8 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-Maybe Computer Science should be in the College of Theology.
+One of the most striking differences between a cat and a lie is that a cat has only nine lives.
 
-<p align="right">-- R. S. Barton</p>
+<p align="right">-- Mark Twain, &quot;Pudd&#x27;nhead Wilson&#x27;s Calendar&quot;</p>
 
 <!-- fortune:end -->
