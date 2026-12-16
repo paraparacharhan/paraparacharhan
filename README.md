@@ -19,6 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-&lt;Flimsy&gt; Anyone here knowledgable in matters of water fowl? If you walk through a park, and a goose starts following you... and ends up following you more than half a mile until you reach your car... at 11pm. Is the goose rabid or something?
+Maybe Computer Science should be in the College of Theology.
+
+<p align="right">-- R. S. Barton</p>
 
 <!-- fortune:end -->
