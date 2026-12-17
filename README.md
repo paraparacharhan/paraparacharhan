@@ -19,8 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-One of the most striking differences between a cat and a lie is that a cat has only nine lives.
-
-<p align="right">-- Mark Twain, &quot;Pudd&#x27;nhead Wilson&#x27;s Calendar&quot;</p>
+You don&#x27;t become a failure until you&#x27;re satisfied with being one.
 
 <!-- fortune:end -->
