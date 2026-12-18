@@ -19,6 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-You don&#x27;t become a failure until you&#x27;re satisfied with being one.
+Many companies that have made themselves dependent on [the equipment of a certain major manufacturer] (and in doing so have sold their soul to the devil) will collapse under the sheer weight of the unmastered complexity of their data processing systems.
+
+<p align="right">-- Edsger W. Dijkstra, SIGPLAN Notices, Volume 17, Number 5</p>
 
 <!-- fortune:end -->
