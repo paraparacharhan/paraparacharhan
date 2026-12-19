@@ -19,8 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-Many companies that have made themselves dependent on [the equipment of a certain major manufacturer] (and in doing so have sold their soul to the devil) will collapse under the sheer weight of the unmastered complexity of their data processing systems.
+The spirit of Plato dies hard. We have been unable to escape the philosophical tradition that what we can see and measure in the world is merely the superficial and imperfect representation of an underlying reality.
 
-<p align="right">-- Edsger W. Dijkstra, SIGPLAN Notices, Volume 17, Number 5</p>
+<p align="right">-- S. J. Gould, &quot;The Mismeasure of Man&quot;</p>
 
 <!-- fortune:end -->
