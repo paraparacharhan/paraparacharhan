@@ -19,8 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-The spirit of Plato dies hard. We have been unable to escape the philosophical tradition that what we can see and measure in the world is merely the superficial and imperfect representation of an underlying reality.
+... [concerning quotation marks] even if we *___did* quote anybody in this business, it probably would be gibberish.
 
-<p align="right">-- S. J. Gould, &quot;The Mismeasure of Man&quot;</p>
+<p align="right">-- Thom McLeod</p>
 
 <!-- fortune:end -->
