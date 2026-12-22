@@ -19,8 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-American business long ago gave up on demanding that prospective employees be honest and hardworking. It has even stopped hoping for employees who are educated enough that they can tell the difference between the men&#x27;s room and the women&#x27;s room without having little pictures on the doors.
-
-<p align="right">-- Dave Barry, &quot;Urine Trouble, Mister&quot;</p>
+If it&#x27;s worth hacking on well, it&#x27;s worth hacking on for money.
 
 <!-- fortune:end -->
