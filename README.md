@@ -19,6 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-If it&#x27;s worth hacking on well, it&#x27;s worth hacking on for money.
+If you think nobody cares if you&#x27;re alive, try missing a couple of car payments.
+
+<p align="right">-- Earl Wilson</p>
 
 <!-- fortune:end -->
