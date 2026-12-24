@@ -19,8 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-If you think nobody cares if you&#x27;re alive, try missing a couple of car payments.
-
-<p align="right">-- Earl Wilson</p>
+After your lover has gone you will still have PEANUT BUTTER!
 
 <!-- fortune:end -->
