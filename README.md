@@ -19,6 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-After your lover has gone you will still have PEANUT BUTTER!
+&quot;Now this is a totally brain damaged algorithm. Gag me with a smurfette.&quot;
+
+<p align="right">-- P. Buhr, Computer Science 354</p>
 
 <!-- fortune:end -->
