@@ -19,8 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-&quot;Now this is a totally brain damaged algorithm. Gag me with a smurfette.&quot;
+&quot;What terrible way to die.&quot; &quot;There are no good ways.&quot;
 
-<p align="right">-- P. Buhr, Computer Science 354</p>
+<p align="right">-- Sulu and Kirk, &quot;That Which Survives&quot;, stardate unknown</p>
 
 <!-- fortune:end -->
