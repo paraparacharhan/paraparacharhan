@@ -19,8 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-&quot;What terrible way to die.&quot; &quot;There are no good ways.&quot;
+To be or not to be.
 
-<p align="right">-- Sulu and Kirk, &quot;That Which Survives&quot;, stardate unknown</p>
+<p align="right">-- Shakespeare To do is to be. -- Nietzsche To be is to do. -- Sartre Do be do be do. -- Sinatra</p>
 
 <!-- fortune:end -->
