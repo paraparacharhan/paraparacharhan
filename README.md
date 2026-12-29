@@ -19,8 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-When in doubt, mumble; when in trouble, delegate; when in charge, ponder.
+I don&#x27;t think &#x27;It&#x27;s better than hurling yourself into a meat grinder&#x27; is a good rationale for doing something.
 
-<p align="right">-- James H. Boren</p>
+<p align="right">-- Andrew Suffield in &lt;20030905221055.GA22354@doc.ic.ac.uk&gt; on debian-devel</p>
 
 <!-- fortune:end -->
