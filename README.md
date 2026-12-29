@@ -19,8 +19,8 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-To be or not to be.
+When in doubt, mumble; when in trouble, delegate; when in charge, ponder.
 
-<p align="right">-- Shakespeare To do is to be. -- Nietzsche To be is to do. -- Sartre Do be do be do. -- Sinatra</p>
+<p align="right">-- James H. Boren</p>
 
 <!-- fortune:end -->
