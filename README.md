@@ -19,8 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-It&#x27;s certainly easy to calculate the average attendance for Perl conferences.
-
-<p align="right">-- Larry Wall in &lt;199710071721.KAA19014@wall.org&gt;</p>
+Tomorrow, you can be anywhere.
 
 <!-- fortune:end -->
