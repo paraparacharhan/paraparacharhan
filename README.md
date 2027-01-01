@@ -19,6 +19,6 @@ Here are some ideas to get you started:
 
 <!-- fortune:start -->
 
-Tomorrow, you can be anywhere.
+It was all so different before everything changed.
 
 <!-- fortune:end -->
